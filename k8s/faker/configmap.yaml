@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: faker-config
+  namespace: faker
+data:
+  S3_ENDPOINT: "http://s3api.home.thgsn.net"
+  S3_BUCKET: "faker"
+  BATCH_SIZE: "1000"

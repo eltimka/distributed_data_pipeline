@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: faker
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/eltimka/distributed_data_pipeline
+    targetRevision: main
+    path: k8s/faker
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: faker
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+      

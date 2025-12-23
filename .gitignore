@@ -1,0 +1,7 @@
+# secret*.yaml
+.idea
+.vscode
+*.code-workspace
+.DS_Store
+*.jar
+*.password
